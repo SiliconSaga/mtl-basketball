@@ -1,7 +1,14 @@
 ---
 title: "Looking for scorekeepers and site managers for game days"
 description: Paid game-day positions for the winter season. Scorekeepers 16 and up at $25 per game, site managers 19 and up at $35 per game.
+image: /flyers/basketball-2026/exports/mtl-basketball-2026-jobs-square.jpg
+image_alt: "MTL Basketball is hiring game day crew: scorekeepers, ages 16 and up, $25 per game, and site managers, ages 19 and up, $35 per game. Paid positions for reliable students and adults with their own transportation, with a QR code to this post"
 featured_until: 2027-01-31
+downloads:
+  - label: "Square for Facebook or Instagram (JPEG)"
+    file: /flyers/basketball-2026/exports/mtl-basketball-2026-jobs-square.jpg
+  - label: "Instagram portrait (JPEG)"
+    file: /flyers/basketball-2026/exports/mtl-basketball-2026-jobs-instagram.jpg
 ---
 
 Happy holidays from MTL Basketball! We're recruiting **scorekeepers** and **site managers** for this season's games.

@@ -3,7 +3,7 @@ layout: page
 title: Flyers
 ---
 
-Season flyers, ready to print, email, or post: generated artwork, a "Reach for It" version with game photos, and a Halloween reminder.
+Season flyers, ready to print, email, or post: generated artwork, a "Reach for It" version with game photos, a Halloween reminder, and a game day crew hiring post.
 
 ## {{ site.data.season.name }} Season
 
@@ -34,6 +34,15 @@ The registration deadline under a moon, with the ball carved as a friendly jack-
 
 Live previews: [instagram]({{ site.baseurl }}/flyers/basketball-2026/halloween-instagram.html) &middot; [square]({{ site.baseurl }}/flyers/basketball-2026/halloween-square.html)
 
-Each division carries its own QR code, pointing straight at that league's TeamSnap form.
+## "We're Hiring" — game day crew
+
+Paid scorekeeper and site manager positions; the QR code opens the [news post]({{ '/news/2026/12/game-day-jobs/' | relative_url }}) with the interest form.
+
+- [Instagram portrait — JPEG]({{ site.baseurl }}/flyers/basketball-2026/exports/mtl-basketball-2026-jobs-instagram.jpg)
+- [Square for Facebook or Instagram — JPEG]({{ site.baseurl }}/flyers/basketball-2026/exports/mtl-basketball-2026-jobs-square.jpg)
+
+Live previews: [instagram]({{ site.baseurl }}/flyers/basketball-2026/jobs-instagram.html) &middot; [square]({{ site.baseurl }}/flyers/basketball-2026/jobs-square.html)
+
+On the registration flyers, each division carries its own QR code, pointing straight at that league's TeamSnap form.
 
 *To update a flyer (for example when a gym is confirmed): edit the HTML in `flyers/basketball-2026/` and open a PR — the exports regenerate automatically and the PR preview shows the result.*
