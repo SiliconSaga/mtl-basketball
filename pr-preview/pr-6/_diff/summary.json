@@ -1,0 +1,20 @@
+{
+  "changed": [
+    "/",
+    "/news/"
+  ],
+  "added": [
+    "/news/2026/12/game-day-jobs/"
+  ],
+  "removed": [],
+  "groups": [
+    {
+      "exemplar": "/",
+      "identical": []
+    },
+    {
+      "exemplar": "/news/",
+      "identical": []
+    }
+  ]
+}
