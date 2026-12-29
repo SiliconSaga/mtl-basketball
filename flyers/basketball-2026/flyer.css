@@ -217,3 +217,31 @@ body { font-family: Oswald, "Arial Narrow", sans-serif; }
 .flyer--ig .spooky-band .fact-big { font-size: 116px; }
 .flyer--ig .spooky-band .fact-kicker { font-size: 32px; }
 .flyer--ig .spooky-band .fact-line { font-size: 30px; }
+
+/* Game day crew hiring (jobs-*.html): the court band carries the two paid
+   roles in place of the season facts; the card's QR goes to the news post,
+   which holds the interest form link, so the art outlives a form change. */
+.roles { position: relative; flex: 1; text-align: left; display: flex; flex-direction: column; gap: 22px; }
+.role-pay { font-size: 78px; font-weight: 700; color: var(--orange); line-height: 1; }
+.role-pay small { font-size: 0.4em; font-weight: 500; color: var(--orange-light); margin-left: 4px; }
+.role-name { font-size: 34px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; line-height: 1.1; }
+.role-line { font-size: 22px; font-weight: 300; }
+.role-line strong { font-weight: 600; }
+.flyer--jobs .headline .sub { font-size: 0.5em; }
+.flyer--jobs .divisions .leagues { font-size: 20px; font-weight: 400; }
+
+.flyer--sq.flyer--jobs .headline { font-size: 116px; margin-top: 10px; }
+.flyer--sq.flyer--jobs .court-band { margin-top: 10px; }
+.flyer--sq .roles .role-pay { font-size: 84px; }
+.flyer--sq .roles .role-line { font-size: 24px; }
+.flyer--sq.flyer--jobs .divisions .leagues { font-size: 22px; }
+.flyer--sq.flyer--jobs .qr-box { width: 150px; }
+
+.flyer--ig.flyer--jobs .headline { font-size: 140px; margin-top: 14px; }
+.flyer--ig .roles { gap: 30px; }
+.flyer--ig .roles .role-pay { font-size: 104px; }
+.flyer--ig .roles .role-name { font-size: 42px; }
+.flyer--ig .roles .role-line { font-size: 28px; }
+.flyer--ig.flyer--jobs .divisions .leagues { font-size: 26px; }
+.flyer--ig.flyer--jobs .division-card h3 { font-size: 40px; }
+.flyer--ig.flyer--jobs .qr-box { width: 190px; }
